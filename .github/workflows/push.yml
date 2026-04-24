@@ -1,0 +1,13 @@
+name: Fail on Push
+
+on:
+  push:
+
+jobs:
+  fail-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Force failure
+        run: |
+          echo "This workflow fails intentionally"
+          exit 1
